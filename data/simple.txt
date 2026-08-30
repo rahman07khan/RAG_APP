@@ -1,0 +1,39 @@
+Python Programming Guide
+
+What is Python?
+Python is a programming language created by Guido van Rossum in 1991.
+It is known for being simple and easy to learn.
+
+Why Use Python?
+1. Easy to read and understand
+2. Large community for help
+3. Tons of useful libraries (tools)
+4. Works on all computers (Windows, Mac, Linux)
+
+Common Uses of Python:
+- Web development: Making websites (Django, Flask)
+- Data Science: Analyzing data (Pandas, NumPy)
+- Machine Learning: AI and smart systems (TensorFlow, PyTorch)
+- Automation: Making tasks automatic
+- Web scraping: Collecting data from websites
+
+Python Features:
+1. Dynamic typing - variables change type automatically
+2. Indentation - code is organized by spacing
+3. Simple syntax - looks like English
+4. Open source - free to use
+
+Getting Started:
+1. Download Python from python.org
+2. Install it (remember to check "Add to PATH")
+3. Open Command Prompt
+4. Type: python --version
+5. Start coding!
+
+Popular Python Libraries:
+- NumPy: Math and numbers
+- Pandas: Working with data
+- Matplotlib: Making charts
+- Requests: Downloading from internet
+- Django: Making websites
+- TensorFlow: Artificial intelligence
